@@ -1,0 +1,124 @@
+
+.btn{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    width: 90%;
+    font-size: 25px;
+    
+}
+.cal{
+    position: fixed;
+     width: 35%;
+   margin-left: 35%;
+border-radius: 15px;
+    background-color: rgb(87, 86, 86);
+margin-top: 30px;
+           border: 1px solid rgba(255, 255, 255, 0.18);
+       box-shadow: 8px 1px 52px 0 rgba(3, 2, 2, 7);
+   padding: 20px 0px 20px 0px;
+   height: 550px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.body{
+
+    display: flex;
+   align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.in{
+    border: none;
+    background-color: rgb(87, 86, 86);
+    color: white;
+    height: 50px;
+    border-radius: 15px;
+     width: 80%;
+    margin-left: 45px;
+    margin-top: 15px;
+}
+
+.r1{
+    color: hsl(73, 100%, 50%);
+    background-color: rgb(78, 77, 77);
+    padding: 15px;
+    border-radius: 50px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 4px 23px  rgb(148, 147, 147);
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+.r2{
+    color: hsl(0, 0%, 100%);
+    background-color: rgb(90, 87, 87);
+    padding: 15px;
+    border-radius: 50px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 4px 23px  rgb(110, 110, 110);
+    margin-bottom: 25px;
+}
+.r3{
+    color: hsl(0, 0%, 100%);
+    background-color: rgb(90, 87, 87);
+    padding: 15px;
+    border-radius: 50px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 4px 23px  rgb(110, 110, 110);
+    margin-bottom: 25px;
+}
+.r4{
+    color: hsl(0, 0%, 100%);
+    background-color: rgb(90, 87, 87);
+    padding: 15px;
+    border-radius: 50px;
+     height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 4px 23px  rgb(110, 110, 110);
+    margin-bottom: 25px;
+}
+.r5{
+    color: hsl(0, 0%, 100%);
+    background-color: rgb(90, 87, 87);
+    padding: 15px;
+    border-radius: 50px;
+     height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 4px 23px  rgb(110, 110, 110);
+}
+#r5{
+    background-color: rgb(200, 255, 0);
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+        box-shadow: 1px 4px 23px  rgb(199, 193, 193);
+
+
+}
+#c4{
+    color: hsl(73, 100%, 50%);
+    font-size: 35px;
+    background-color: rgb(78, 77, 77);
+    box-shadow: 1px 4px 23px  rgb(148, 147, 147);
+
+
+
+}
