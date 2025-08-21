@@ -1,0 +1,18 @@
+.cla{
+    margin-left: 540px;
+    margin-top: 90px;
+   
+
+}
+.cla h1{
+    margin-left: 65px;
+    
+}
+body{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmSu1Vo6Gf73zjaefXyUjkLAVssAnTBfVQVw&s");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.btn{
+    background-color: rgb(90, 88, 88);
+}

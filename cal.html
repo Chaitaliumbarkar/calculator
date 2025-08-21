@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    <div class="cla">
+    <h1>Calculator</h1>
+    <form action="" name="clc">
+        <input type="text" name="display" style="width:290px; height:70px; background-color: #8b5105;color: white; border: none; border-radius: 5px;"><br>
+        <input  type="button" value="0" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='0' ">
+        <input  type="button" value="1"style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='1'">
+        <input  type="button" value="2" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='2'" >
+        <input  type="button" value="+" style="margin: 5px; background-color: #ffffff; width: 60px; height: 60px;" onclick="clc.display.value +='+'"><br>
+        <input type="button" value="3" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='3'">
+        <input  type="button" value="4" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='4'">
+        <input  type="button" value="5" style="width: 60px; height: 60px;margin: 5px;" onclick="clc.display.value +='5'">
+        <input  type="button" value="-" style=" background-color: #ffffff;width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='-'"><br>
+        <input type="button" value="6" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='6'">
+        <input  type="button" value="7" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='7'">
+        <input  type="button" value="8" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='8'">
+        <input  type="button" value="*" style=" background-color: #ffffff; width: 60px; height: 60px;margin: 5px;" onclick="clc.display.value +='*'"><br>
+        <input  type="button" value="9" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value +='9'">
+        <input  type="button" value="c" style="width: 60px; height: 60px; margin: 5px;" onclick="clc.display.value =''">
+        <input  type="button" value="=" style="margin: 5px; background-color: #ffffff; width: 60px; height: 60px;"  onclick="clc.display.value =eval(clc.display.value)">
+        <input  type="button" value="/" style="margin: 5px; background-color: #ffffff; width: 60px; height: 60px;" onclick="clc.display.value +='/'">
+    </form>
+    </div>
+</body>
+</html>
